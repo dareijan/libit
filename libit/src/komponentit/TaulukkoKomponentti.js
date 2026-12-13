@@ -4,14 +4,24 @@ import Col from 'react-bootstrap/Col';
 
 const TaulukkoKomponentti = ({ data }) => {
     const rows = data.map(item => Object.values(item));
+    
     return (
       <Container>
-          {rows.map((row, index) => (
-            <Row className="kirjatspan"> 
+          {rows.map((row, index1) => (
+            <Row className="py-2" key={index1}>
                 {row.map((cell, index) => 
-                <Col className="kirjatspan">
-                  {cell}
-                </Col>
+               
+                  <Col className='kirjatspan' key={index} xs={(index === 0 || index === 2 ) ? 4 : undefined}>             
+
+                    {index===0  ? cleanText(cell) : ""}
+
+                    {index===1  || index===2 || index===3  ? cell : ""}
+
+                    {cell.length === 3 ? cell : ""}
+                    
+                    {cell.substring(0,3)==='htt' ? <a href={cell} alt='Linkki' target='_blank' rel='noopener noreferrer'>Linkki </a> : ""}
+
+                  </Col>
               )}
           </Row>
           ))}
@@ -19,4 +29,20 @@ const TaulukkoKomponentti = ({ data }) => {
     );
   };
   
+
+function cleanText(str) {
+  let result = String(str ?? '');
+
+  // If the string ends with "...", remove the dots and the (partial) word before them
+  if (result.endsWith('...')) {
+    result = result.slice(0, -3);           // remove the three dots
+    result = result.replace(/\S+$/, '');    // remove the last word
+  }
+
+  // Remove ":" and "=" characters
+  result = result.replace(/[:=]/g, '');
+
+  // Collapse leftover double spaces and trim
+  return result.replace(/\s{2,}/g, ' ').trim();
+}
   export default TaulukkoKomponentti;

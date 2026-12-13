@@ -10,7 +10,7 @@ const TaulukkoKuvaHarmaannettuKomponentti = ({ data }) => {
                   <td key={index}>
                     <div align="center">
                       <span className="harmaannettu">
-                        <img src={cell} width="200"></img>
+                        <img src={cell} width="200" alt=""></img>
                       </span>
                     </div>
                   </td>

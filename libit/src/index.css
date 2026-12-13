@@ -5,10 +5,12 @@ body {
   color:slategray;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  font-size:  10pt;
 }
 
 
 code {
   font-family:  'Cantarell', 'Fira Sans', 'Droid Sans',
     monospace;
+    font-size:x-small;
 }

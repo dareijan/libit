@@ -9,7 +9,7 @@ const TaulukkoKuvaKomponentti = ({ data }) => {
             <tr>
               <td key={index}>
                 <div align="center">
-                  <img src={cell} width="200"></img>
+                  <img src={cell} width="200" alt=""></img>
                 </div>
               </td>
             </tr>
