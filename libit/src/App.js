@@ -1,92 +1,141 @@
 
+import { useState, useEffect } from 'react';
+
 import "./App.css";
 import viimeksipaivitetty from './tiedot/viimeksipaivitetty.json'
-import kirjat from './tiedot/kirjat.json'
 
-import kirjat_Halssila from './tiedot/kirjat_Halssila.json'
-import kirjat_Jyväskylä_yhteiskokoelma from './tiedot/kirjat_Jyväskylä_yhteiskokoelma.json'
-import kirjat_Jyväskylä_pääkirjasto from './tiedot/kirjat_Jyväskylän_pääkirjasto.json'
-import kirjat_Keljonkangas from './tiedot/kirjat_Keljonkangas.json'
-import kirjat_Keltinmäki from './tiedot/kirjat_Keltinmäki.json'
-import kirjat_Kuokkala from './tiedot/kirjat_Kuokkala.json'
-import kirjat_Palokka from './tiedot/kirjat_Palokka.json'
-import kirjat_Säynätsalo from './tiedot/kirjat_Säynätsalo.json'
-import kirjat_Vaajakoski from './tiedot/kirjat_Vaajakoski.json'
-
-import kannetvapaana from './tiedot/kannetvapaana.json'
-import kannetlainassa from './tiedot/kannetlainassa.json'
 import TaulukkoKomponentti from './komponentit/TaulukkoKomponentti'
-import TaulukkoKuvaKomponentti from './komponentit/TaulukkoKuvaKomponentti'
-import TaulukkoKuvaHarmaannettuKomponentti from './komponentit/TaulukkoKuvaHarmaannettuKomponentti'
 import ViimeksiPaivitettyKomponentti from './komponentit/ViimeksipaivitettyKomponentti'
 
 
+import Form from 'react-bootstrap/Form';
+import Container from 'react-bootstrap/Container';
+import Row from 'react-bootstrap/Row';
+import Col from 'react-bootstrap/Col';
 
-import Alert from 'react-bootstrap/Alert';
+const createLoaders = (folder) => ({
+/*  J: () => import(`./tiedot/kirjat_P.json`),
+  kirjaset: () => import(`./kirjaset/kirjat_P.json`),
+  */
+  kirjat_Halssila: () => import(`./tiedot/${folder}/kirjat_Halssila.json`),
+  kirjat_Jyväskylä_yhteiskokoelma: () => import(`./tiedot/${folder}/kirjat_Jyväskylä_yhteiskokoelma.json`),
+  kirjat_Jyväskylä_pääkirjasto: () => import(`./tiedot/${folder}/kirjat_Jyväskylän_pääkirjasto.json`),
+  kirjat_Keljonkangas: () => import(`./tiedot/${folder}/kirjat_Keljonkangas.json`),
+  kirjat_Keltinmäki: () => import(`./tiedot/${folder}/kirjat_Keltinmäki.json`),
+  kirjat_Kuokkala: () => import(`./tiedot/${folder}/kirjat_Kuokkala.json`),
+  kirjat_Palokka: () => import(`./tiedot/${folder}/kirjat_Palokka.json`),
+  kirjat_Säynätsalo: () => import(`./tiedot/${folder}/kirjat_Säynätsalo.json`),
+  
+  kirjat_Vaajakoski: () => import(`./tiedot/${folder}/kirjat_Vaajakoski.json`),
+})
 
-const App = () => {
-    return (
+const FOLDERS = ['video', 'esine', 'lautapeli']
 
+export default function App() {
+
+    const [place, setPlace] = useState(
+        () => new URLSearchParams(window.location.search).get('place') || 'l'
+    )
+    const [data, setData] = useState(null)
+    const [error, setError] = useState(null)
+
+    useEffect(() => {
+        setError(null)
+
+        const folder = FOLDERS.includes(place) ? place : 'video'
+
+        const entries = Object.entries(createLoaders(folder)).map(
+            async ([name, load]) => [name, (await load()).default]
+        )
+
+        Promise.all(entries)
+            .then((results) => setData(Object.fromEntries(results)))
+            .catch((error) => console.error('Loading failed:', error))
+        }, [place])
+
+  if (error) return <p>{error} <a href={window.location.pathname}>Back to default</a></p>
+  if (!data) return <p>Loading...</p>
+  return (
     <p>
-        <span align="center">
+        <div align="center">
             <br />
             <h1>Libit!</h1>
             <div>    
                 <ViimeksiPaivitettyKomponentti data={viimeksipaivitetty} />
             </div> 
             <br />                           
-        </span>
         <br />
-        <div align="center">
-        <Alert variant="light">
-            <Alert.Heading> Libit lyhyesti </Alert.Heading>
-            <p>
-                Sivulla on suosituimpien kohteiden saatavuus yhdellä sivulla.  Päivitetään tietoja omalla ajallani. 
-            </p><p>Libits sopii sinulle jos menet kirjatoon lähinnä katsomaan onko kirjastossa sillä hetkellä vapaana mukavia elokuvia. Toivon että tämä tuo lukuiloa lapsille ja nuorille.
-            </p>
-        </Alert>
+
+      <Container>
+        <Row>
+          <Col md="9" class="rivispan-col">
+            <br />
+
+            <div align="center">
+              <div
+                className="mb-3"
+                style={{
+                  maxWidth: '200px',
+                  margin: '0 auto',
+                }}
+              >
+                <Form.Select
+                size="sm"
+                value={place}
+                onChange={(e) => {
+                    const selected = e.target.value
+                    setPlace(selected)
+                    window.history.replaceState(null, '', `?place=${encodeURIComponent(selected)}`)
+                }}
+                >
+                  <option value="video">Video</option>
+
+                  <option value="esine">Esine </option>
+
+                  <option value="lautapeli">Lautapeli</option>
+
+               </Form.Select>
+              </div>
+
+
+            </div>
+          </Col>
+        </Row>
+      </Container>
+
         </div>
         <br />        
             
         <span >
-            <TaulukkoKomponentti data={kirjat_Vaajakoski} />
+            <TaulukkoKomponentti data={data.kirjat_Vaajakoski} />
         </span>    
         <span >
-            <TaulukkoKomponentti data={kirjat_Halssila} />
+            <TaulukkoKomponentti data={data.kirjat_Halssila} />
         </span>
         <span >
-            <TaulukkoKomponentti data={kirjat_Jyväskylä_pääkirjasto} />
+            <TaulukkoKomponentti data={data.kirjat_Jyväskylä_pääkirjasto} />
         </span>
         <span >
-            <TaulukkoKomponentti data={kirjat_Jyväskylä_yhteiskokoelma} />
+            <TaulukkoKomponentti data={data.kirjat_Jyväskylä_yhteiskokoelma} />
         </span>        
         <span >
-            <TaulukkoKomponentti data={kirjat_Keljonkangas} />
+            <TaulukkoKomponentti data={data.kirjat_Keljonkangas} />
         </span>
         <span >
-            <TaulukkoKomponentti data={kirjat_Keltinmäki} />
+            <TaulukkoKomponentti data={data.kirjat_Keltinmäki} />
         </span>
         <span >
-            <TaulukkoKomponentti data={kirjat_Kuokkala} />
+            <TaulukkoKomponentti data={data.kirjat_Kuokkala} />
         </span>
         <span >
-            <TaulukkoKomponentti data={kirjat_Palokka} />
+            <TaulukkoKomponentti data={data.kirjat_Palokka} />
         </span>
         <span >
-            <TaulukkoKomponentti data={kirjat_Säynätsalo} />
+            <TaulukkoKomponentti data={data.kirjat_Säynätsalo} />
         </span>
-    
-        {/*
-        <div>
-            <TaulukkoKuvaKomponentti data={kannetvapaana} />
-        </div>
-        <div>
-            <TaulukkoKuvaHarmaannettuKomponentti data={kannetlainassa} />
-        </div>   
-        */}
 
     </p>
     
     );
   };
-  export default App;
+  

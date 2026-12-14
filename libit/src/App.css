@@ -3,7 +3,7 @@
 }
 
 body {
-  font-size: 14pt;
+  font-size: 10pt;
 }
 
 .App-logo {
@@ -40,20 +40,12 @@ body {
     transform: rotate(360deg);
   }
 }
-
-.harmaannettu {
-  filter: grayscale(100%); 
-}
-
-.vapaana {
-  color:pink;
-}
 td {
   font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif, 'Courier New', Courier, monospace, Georgia, 'Times New Roman', Times, serif; /*, sans-serif Garde, Helvetica;*/
   letter-spacing: 0.5mm;
   height: 70px;
   padding: 10px;
-  font-size: 9pt;
+  font-size:7pt;
   white-space: nowrap;
 }
 
@@ -66,13 +58,27 @@ th {
     white-space: nowrap;
 }
 
+
+
+.rivispan-col {
+  text-align: left;
+  line-height: 4;
+  margin: 10px;    
+  margin-top: 20px;      
+  font-size: 7pt;   
+}
+
+
+
+
 @media only screen and (max-width: 900px) and (orientation : landscape) {    
 
   .kirjatspan-col {
     text-align: left;
-    line-height: 4;
-    margin: 10px;    
-    margin-top: 20px;         
+    line-height: 2;
+    margin: 5px;    
+    margin-top: 20px;      
+    font-size: 7pt;   
   }
 }
 
@@ -84,22 +90,11 @@ th {
     line-height: 4;
     margin: 10px;    
     margin-top: 20px;         
-      padding-top: 10px;
-  padding-bottom: 10px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-size: 8pt;
   }
 }
-
-@media only screen and (max-width: 900px) and (orientation : landscape) {    
-
-  .esinespan {
-    width: 500px;
-    text-align: left;
-    line-height: 4;
-    margin: 5px;    
-    margin-top: 5px;         
-  }
-}
-
 
 @media only screen and (max-width: 800px) and (orientation : landscape) {    
 
@@ -124,8 +119,4 @@ th {
 
 .alert {
    width: 90%;
-}
-
-.vihrea {
-  color: 'green';
 }

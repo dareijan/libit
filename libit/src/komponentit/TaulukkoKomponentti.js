@@ -11,7 +11,7 @@ const TaulukkoKomponentti = ({ data }) => {
             <Row className="py-2" key={index1}>
                 {row.map((cell, index) => 
                
-                  <Col className='kirjatspan' key={index} xs={(index === 0 || index === 2 ) ? 4 : undefined}>             
+                  <Col className='kirjatspan-col' key={index} xs={(index === 0 || index === 2 ) ? 4 : undefined}>             
 
                     {index===0  ? cleanText(cell) : ""}
 
