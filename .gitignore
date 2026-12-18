@@ -26,3 +26,4 @@ libit/src/tiedot/lautapeli/viimeksipaivitetty.json
 libit/src/tiedot/esine/viimeksipaivitetty.json
 käynnistysloki.log
 kaynnistysloki.log
+libit/package-lock.json

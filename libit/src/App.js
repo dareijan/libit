@@ -14,9 +14,6 @@ import Row from 'react-bootstrap/Row';
 import Col from 'react-bootstrap/Col';
 
 const createLoaders = (folder) => ({
-/*  J: () => import(`./tiedot/kirjat_P.json`),
-  kirjaset: () => import(`./kirjaset/kirjat_P.json`),
-  */
   kirjat_Halssila: () => import(`./tiedot/${folder}/kirjat_Halssila.json`),
   kirjat_Jyväskylä_yhteiskokoelma: () => import(`./tiedot/${folder}/kirjat_Jyväskylä_yhteiskokoelma.json`),
   kirjat_Jyväskylä_pääkirjasto: () => import(`./tiedot/${folder}/kirjat_Jyväskylän_pääkirjasto.json`),

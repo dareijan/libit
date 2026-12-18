@@ -3,7 +3,7 @@
 }
 
 body {
-  font-size: 10pt;
+  font-size: 6pt;
 }
 
 .App-logo {
@@ -64,7 +64,7 @@ th {
   line-height: 4;
   margin: 10px;    
   margin-top: 20px;      
-  font-size: 7pt;   
+  font-size: 6pt;   
 }
 
 
@@ -74,7 +74,7 @@ th {
 
   .kirjatspan-col {
     text-align: left; 
-    font-size: 8pt;   
+    font-size: 6pt;   
   }
 }
 
@@ -83,7 +83,7 @@ th {
 
   .kirjatspan-row {
     text-align: left;
-    font-size: 8pt;
+    font-size: 6pt;
   }
 }
 

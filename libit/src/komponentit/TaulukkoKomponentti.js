@@ -28,9 +28,9 @@ const TaulukkoKomponentti = ({ data }) => {
 
                     {index===1  && cell.length===0 ? <i class="bi bi-arrow-return-left"></i> : ""}
 
-                    {index === 3 && (cell.substring(0,6)==='Aikuis') ? <InformaatioIkoni text={cell} id={`${index1}-${index}`} label={`Aikuistenosasto`} />  : ""}
-                    {index === 3 && (cell.substring(0,6)==='Lasten') ? <InformaatioIkoni text={cell} id={`${index1}-${index}`} label={`Lastenosasto`} />  : ""}
-                    {index === 3 && (cell.substring(0,6)==='Nuorte') ? <InformaatioIkoni text={cell} id={`${index1}-${index}`} label={`Nuortennosasto`} />  : ""}
+                    {index===3 && (cell.substring(0,6)==='Aikuis') ? <InformaatioIkoni text={cell} id={`${index1}-${index}`} label={`Aikuisten`} />  : ""}
+                    {index===3 && (cell.substring(0,6)==='Lasten') ? <InformaatioIkoni text={cell} id={`${index1}-${index}`} label={`Lasten`} />  : ""}
+                    {index===3 && (cell.substring(0,6)==='Nuorte') ? <InformaatioIkoni text={cell} id={`${index1}-${index}`} label={`Nuorten`} />  : ""}
 
                   </Col>
               )}
