@@ -14,7 +14,7 @@ const TaulukkoKomponentti = ({ data }) => {
             <Row className="py-3" key={index1}>
                 {row.map((cell, index) => 
                
-                  <Col className='kirjatspan-col' key={index} xs={(index === 0 || index === 2 ) ? 4 : 2}>             
+                  <Col className='kirjatspan-col' key={index} xs={(index === 0 || index===2) ? 4 : 2}>             
 
                     {/*{index===0  ? cleanText(cell) : ""} pisteitä sisältävät*/}
 
@@ -28,9 +28,9 @@ const TaulukkoKomponentti = ({ data }) => {
 
                     {index===1  && cell.length===0 ? <i class="bi bi-arrow-return-left"></i> : ""}
 
-                    {index===3 && (cell.substring(0,6)==='Aikuis') ? <InformaatioIkoni text={cell} id={`${index1}-${index}`} label={`Aikuisten`} />  : ""}
-                    {index===3 && (cell.substring(0,6)==='Lasten') ? <InformaatioIkoni text={cell} id={`${index1}-${index}`} label={`Lasten`} />  : ""}
-                    {index===3 && (cell.substring(0,6)==='Nuorte') ? <InformaatioIkoni text={cell} id={`${index1}-${index}`} label={`Nuorten`} />  : ""}
+                    {index===3 && (cell.substring(0,6)==='Aikuis') ? <InformaatioIkoni text={cell} id={`${index1}-${index}`} label={`Aikuiset`} />  : ""}
+                    {index===3 && (cell.substring(0,6)==='Lasten') ? <InformaatioIkoni text={cell} id={`${index1}-${index}`} label={`Lapset`} />  : ""}
+                    {index===3 && (cell.substring(0,6)==='Nuorte') ? <InformaatioIkoni text={cell} id={`${index1}-${index}`} label={`Nuoret`} />  : ""}
 
                   </Col>
               )}

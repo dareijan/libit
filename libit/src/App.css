@@ -48,15 +48,13 @@ td {
   white-space: nowrap;
 }
 
-tr
-{
+tr {
   line-height: 30px;
 }
 
 th {
     white-space: nowrap;
 }
-
 
 
 .rivispan-col {
@@ -75,7 +73,6 @@ th {
   .kirjatspan-col {
     text-align: left; 
     font-size: 7pt; 
-  
   }
 }
 
@@ -84,7 +81,7 @@ th {
 
   .kirjatspan-row {
     text-align: left;
-    font-size: 6 pt;
+    font-size: 7pt;
   }
 }
 
@@ -92,7 +89,7 @@ th {
 
   .kirjatcontainer{
     text-align: left;
-    line-height: 3;
+    line-height: 2;
     margin: 20px;    
     margin-top: 20px;        
     padding-top: 10px;
