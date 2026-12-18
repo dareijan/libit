@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunklibit=self.webpackChunklibit||[]).push([[377],{2377:s=>{s.exports=JSON.parse('[{"nimeke":"Kirjastokassi : KESKI KIRJASTOT : JYV\xc4SKYL\xc4N ...","vapautuu":"Varauksia","kirjasto":"Kuokkala Aikuistenosasto","hylly":"02.3KIR","kirjastourl":"https://keski.finna.fi/Record/keski.3035841"}]')}}]);
