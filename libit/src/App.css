@@ -45,7 +45,6 @@ td {
   letter-spacing: 0.5mm;
   height: 70px;
   padding: 10px;
-  font-size:7pt;
   white-space: nowrap;
 }
 
@@ -74,11 +73,8 @@ th {
 @media only screen and (max-width: 900px) and (orientation : landscape) {    
 
   .kirjatspan-col {
-    text-align: left;
-    line-height: 2;
-    margin: 5px;    
-    margin-top: 20px;      
-    font-size: 7pt;   
+    text-align: left; 
+    font-size: 8pt;   
   }
 }
 
@@ -87,11 +83,6 @@ th {
 
   .kirjatspan-row {
     text-align: left;
-    line-height: 4;
-    margin: 10px;    
-    margin-top: 20px;         
-    padding-top: 10px;
-    padding-bottom: 10px;
     font-size: 8pt;
   }
 }
