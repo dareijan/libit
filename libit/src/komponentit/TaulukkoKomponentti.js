@@ -1,6 +1,8 @@
 import Container from 'react-bootstrap/Container';
 import Row from 'react-bootstrap/Row';
 import Col from 'react-bootstrap/Col';
+import "bootstrap-icons/font/bootstrap-icons.css";
+
 
 const TaulukkoKomponentti = ({ data }) => {
     const rows = data.map(item => Object.values(item));
@@ -11,16 +13,17 @@ const TaulukkoKomponentti = ({ data }) => {
             <Row className="py-2" key={index1}>
                 {row.map((cell, index) => 
                
-                  <Col className='kirjatspan-col' key={index} xs={(index === 0 || index === 2 ) ? 4 : undefined}>             
+                  <Col className='kirjatspan-col' key={index} xs={(index === 0 || index === 2 ) ? 4 : 2}>             
 
-                    {index===0  ? cleanText(cell) : ""}
+                    {/*{index===0  ? cleanText(cell) : ""}*/}
 
-                    {index===1  || index===2 || index===3  ? cell : ""}
+                    { index===0 || index===2 || index===3  ? cell : ""}
 
                     {cell.length === 3 ? cell : ""}
                     
                     {cell.substring(0,3)==='htt' ? <a href={cell} alt='Linkki' target='_blank' rel='noopener noreferrer'>Linkki </a> : ""}
-
+                    {index===1  && (cell.substring(0,4)==='Vara' || cell.substring(0,4)==='Kulj')  ? <i class="bi bi-clock-fill"></i> : ""}
+                    {index===1  && (cell.substring(0,4)!=='Vara' && cell.substring(0,4)!=='Kulj') ? cell: ""}
                   </Col>
               )}
           </Row>
@@ -30,7 +33,7 @@ const TaulukkoKomponentti = ({ data }) => {
   };
   
 
-function cleanText(str) {
+/* function cleanText(str) {
   let result = String(str ?? '');
 
   // If the string ends with "...", remove the dots and the (partial) word before them
@@ -44,5 +47,5 @@ function cleanText(str) {
 
   // Collapse leftover double spaces and trim
   return result.replace(/\s{2,}/g, ' ').trim();
-}
+}*/
   export default TaulukkoKomponentti;

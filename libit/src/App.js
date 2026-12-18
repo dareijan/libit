@@ -106,33 +106,33 @@ export default function App() {
         </div>
         <br />        
             
-        <span >
+        
             <TaulukkoKomponentti data={data.kirjat_Vaajakoski} />
-        </span>    
-        <span >
+            
+        
             <TaulukkoKomponentti data={data.kirjat_Halssila} />
-        </span>
-        <span >
+        
+        
             <TaulukkoKomponentti data={data.kirjat_Jyväskylä_pääkirjasto} />
-        </span>
-        <span >
+        
+        
             <TaulukkoKomponentti data={data.kirjat_Jyväskylä_yhteiskokoelma} />
-        </span>        
-        <span >
+                
+        
             <TaulukkoKomponentti data={data.kirjat_Keljonkangas} />
-        </span>
-        <span >
+        
+        
             <TaulukkoKomponentti data={data.kirjat_Keltinmäki} />
-        </span>
-        <span >
+        
+        
             <TaulukkoKomponentti data={data.kirjat_Kuokkala} />
-        </span>
-        <span >
+        
+        
             <TaulukkoKomponentti data={data.kirjat_Palokka} />
-        </span>
-        <span >
+        
+        
             <TaulukkoKomponentti data={data.kirjat_Säynätsalo} />
-        </span>
+        
 
     </p>
     
