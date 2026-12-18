@@ -1,6 +1,6 @@
 import { OverlayTrigger, Popover } from "react-bootstrap";
 
-export default function InformaatioIkoni({ text, id, icon = "bi-info-circle", label = "" }) {
+export default function InformaatioIkoni({ text, id, icon = "bi-info-circle h6", label = "" }) {
   return (
     <OverlayTrigger
       trigger="click"

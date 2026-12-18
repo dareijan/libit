@@ -11,7 +11,7 @@ const TaulukkoKomponentti = ({ data }) => {
     return (
       <Container>
           {rows.map((row, index1) => (
-            <Row className="py-3" key={index1}>
+            <Row className="py-4" key={index1}>
                 {row.map((cell, index) => 
                
                   <Col className='kirjatspan-col' key={index} xs={(index === 0 || index===2) ? 4 : 2}>             
@@ -23,10 +23,10 @@ const TaulukkoKomponentti = ({ data }) => {
                     {cell.length === 3 ? cell : ""}  {/* kirjastoluokan sisältävät*/}
                     
                     {cell.substring(0,3)==='htt' ? <a href={cell} alt='Linkki' target='_blank' rel='noopener noreferrer'>Linkki </a> : ""}
-                    {index===1  && (cell.substring(0,4)==='Vara' || cell.substring(0,4)==='Kulj') ? <i class="bi bi-clock-fill"></i> : ""}
+                    {index===1  && (cell.substring(0,4)==='Vara' || cell.substring(0,4)==='Kulj') ? <i class="bi bi-clock h6"></i> : ""}
                     {index===1  && (cell.substring(0,4)!=='Vara' && cell.substring(0,4)!=='Kulj') ? cell : ""}
 
-                    {index===1  && cell.length===0 ? <i class="bi bi-arrow-return-left"></i> : ""}
+                    {index===1  && cell.length===0 ? <i class="bi bi-arrow-return-left" h6></i> : ""}
 
                     {index===3 && (cell.substring(0,6)==='Aikuis') ? <InformaatioIkoni text={cell} id={`${index1}-${index}`} label={`Aikuiset`} />  : ""}
                     {index===3 && (cell.substring(0,6)==='Lasten') ? <InformaatioIkoni text={cell} id={`${index1}-${index}`} label={`Lapset`} />  : ""}
