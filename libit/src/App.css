@@ -3,7 +3,7 @@
 }
 
 body {
-  font-size: 7pt;
+/*  font-size: 1.3rem;*/
 }
 
 .App-logo {
@@ -62,40 +62,8 @@ th {
   line-height: 4;
   margin: 10px;    
   margin-top: 20px;      
-  font-size: 7pt;   
 }
 
-
-
-
-@media only screen and (max-width: 900px) and (orientation : landscape) {    
-
-  .kirjatspan-col {
-    text-align: left; 
-    font-size: 7pt; 
-  }
-}
-
-
-@media only screen and (max-width: 900px) and (orientation : landscape) {    
-
-  .kirjatspan-row {
-    text-align: left;
-    font-size: 7pt;
-  }
-}
-
-@media only screen and (max-width: 800px) and (orientation : landscape) {    
-
-  .kirjatcontainer{
-    text-align: left;
-    line-height: 2;
-    margin: 20px;    
-    margin-top: 20px;        
-    padding-top: 10px;
-    padding-bottom: 10px; 
-  }
-}
 
 
 .div {
@@ -108,4 +76,22 @@ th {
 
 .alert {
    width: 90%;
+}
+
+@media only screen and (max-width: 400px) {
+  .kirjatspan-col,
+  .kirjatspan-row {
+    text-align: left;
+    font-size: 1.5rem !important;    /* larger than body's 1.3rem */
+  }
+}
+
+@media only screen and (max-width: 400px) and (orientation: landscape) {
+  .kirjatcontainer {
+    text-align: left;
+    line-height: 2;
+    margin: 20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+  }
 }

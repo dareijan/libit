@@ -4,7 +4,6 @@ import Col from 'react-bootstrap/Col';
 import "bootstrap-icons/font/bootstrap-icons.css";
 import InformaatioIkoni from "./InformaatioIkoni";
 
-
 const TaulukkoKomponentti = ({ data }) => {
     const rows = data.map(item => Object.values(item));
     

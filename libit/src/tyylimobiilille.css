@@ -1,0 +1,32 @@
+
+
+
+@media only screen and (max-width: 900px) and (orientation : horizontal) {    
+
+  .kirjatspan-col {
+    text-align: left; 
+    font-size: 1.2rem; 
+  }
+}
+
+
+@media only screen and (max-width: 900px) and (orientation : horizontal) {    
+  body { background: lime; }
+
+  .kirjatspan-row {
+    text-align: left;
+    font-size: 1.2rem;
+  }
+}
+
+@media only screen and (max-width: 800px) and (orientation : landscape) {    
+
+  .kirjatcontainer{
+    text-align: left;
+    line-height: 2;
+    margin: 20px;    
+    margin-top: 20px;        
+    padding-top: 10px;
+    padding-bottom: 10px; 
+  }
+}
