@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/libit/static/css/main.18328e5b.css",
-    "main.js": "/libit/static/js/main.c177325d.js",
+    "main.js": "/libit/static/js/main.969a4c42.js",
     "static/js/245.cee9ce39.chunk.js": "/libit/static/js/245.cee9ce39.chunk.js",
     "static/js/602.472f84e8.chunk.js": "/libit/static/js/602.472f84e8.chunk.js",
     "static/js/28.307a2182.chunk.js": "/libit/static/js/28.307a2182.chunk.js",
@@ -10,7 +10,7 @@
     "static/js/297.f00d3ce3.chunk.js": "/libit/static/js/297.f00d3ce3.chunk.js",
     "static/js/272.5fe367ba.chunk.js": "/libit/static/js/272.5fe367ba.chunk.js",
     "static/js/943.34249990.chunk.js": "/libit/static/js/943.34249990.chunk.js",
-    "static/js/493.cee4ca71.chunk.js": "/libit/static/js/493.cee4ca71.chunk.js",
+    "static/js/493.54555eb9.chunk.js": "/libit/static/js/493.54555eb9.chunk.js",
     "static/js/688.6354b268.chunk.js": "/libit/static/js/688.6354b268.chunk.js",
     "static/js/579.81412337.chunk.js": "/libit/static/js/579.81412337.chunk.js",
     "static/js/109.f62f6ea5.chunk.js": "/libit/static/js/109.f62f6ea5.chunk.js",
@@ -18,11 +18,11 @@
     "static/js/345.03f2fb19.chunk.js": "/libit/static/js/345.03f2fb19.chunk.js",
     "static/js/127.d23bb351.chunk.js": "/libit/static/js/127.d23bb351.chunk.js",
     "static/js/377.71339f5b.chunk.js": "/libit/static/js/377.71339f5b.chunk.js",
-    "static/js/78.5ecf3173.chunk.js": "/libit/static/js/78.5ecf3173.chunk.js",
-    "static/js/320.d3b25dbe.chunk.js": "/libit/static/js/320.d3b25dbe.chunk.js",
+    "static/js/78.baf5953a.chunk.js": "/libit/static/js/78.baf5953a.chunk.js",
+    "static/js/320.3f50d8e9.chunk.js": "/libit/static/js/320.3f50d8e9.chunk.js",
     "static/js/915.2445d1c3.chunk.js": "/libit/static/js/915.2445d1c3.chunk.js",
     "static/js/354.dfb1fd5f.chunk.js": "/libit/static/js/354.dfb1fd5f.chunk.js",
-    "static/js/628.b20e1988.chunk.js": "/libit/static/js/628.b20e1988.chunk.js",
+    "static/js/628.c0b600a4.chunk.js": "/libit/static/js/628.c0b600a4.chunk.js",
     "static/js/605.d2d86f66.chunk.js": "/libit/static/js/605.d2d86f66.chunk.js",
     "static/js/62.2195cfe3.chunk.js": "/libit/static/js/62.2195cfe3.chunk.js",
     "static/js/192.735526a7.chunk.js": "/libit/static/js/192.735526a7.chunk.js",
@@ -34,11 +34,11 @@
     "static/media/bootstrap-icons.woff2?": "/libit/static/media/bootstrap-icons.78be1a7fd85891ea64a5.woff2",
     "index.html": "/libit/index.html",
     "main.18328e5b.css.map": "/libit/static/css/main.18328e5b.css.map",
-    "main.c177325d.js.map": "/libit/static/js/main.c177325d.js.map",
+    "main.969a4c42.js.map": "/libit/static/js/main.969a4c42.js.map",
     "453.c99a2466.chunk.js.map": "/libit/static/js/453.c99a2466.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.18328e5b.css",
-    "static/js/main.c177325d.js"
+    "static/js/main.969a4c42.js"
   ]
 }
