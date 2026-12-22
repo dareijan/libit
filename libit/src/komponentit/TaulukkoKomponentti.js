@@ -19,7 +19,7 @@ const TaulukkoKomponentti = ({ data }) => {
 
                     {index===0 || index===2 ? cell : ""}  {/* perusrivi */}
 
-                    {cell.length === 3 ? cell : ""}  {/* kirjastoluokan sisältävät*/}
+                    {/* kirjastoluokan sisältävät  cell.length === 3 ? cell : "" */}
                     
                     {cell.substring(0,3)==='htt' ? <a href={cell} alt='Linkki' target='_blank' rel='noopener noreferrer'>Linkki </a> : ""}
                     {index===1  && (cell.substring(0,4)==='Vara' || cell.substring(0,4)==='Kulj') ? <i class="bi bi-clock h6"></i> : ""}

@@ -78,11 +78,11 @@ th {
    width: 90%;
 }
 
-@media only screen and (max-width: 400px) {
+@media only screen and (max-width: 500px) {
   .kirjatspan-col,
   .kirjatspan-row {
     text-align: left;
-    font-size: 1.5rem !important;    /* larger than body's 1.3rem */
+    font-size: 1.2rem !important;    /* larger than body's 1.3rem */
   }
 }
 
