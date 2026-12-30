@@ -79,3 +79,7 @@ npm install gh-pages --save-dev
 npm run deploy
 
 cd C:\workspaces\Oma_Libbits_VisualStudioCode\libit\libit\src\
+
+30.12.2027
+
+pip install json-repair
